@@ -1,0 +1,45 @@
+# Gradle
+.gradle/
+/build/
+**/build/
+*/build/
+
+# Local configuration file (sdk path, etc.)
+local.properties
+
+# Log files
+*.log
+
+# Android Studio
+.idea/
+*.iml
+
+# Kotlin/Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Android generated files
+*.apk
+*.ap_
+*.dex
+*.class
+*.so
+*.nar
+*.jnilib
+*.keystore
+
+# Build system files
+.cxx/
+.externalNativeBuild/
+
+# Captures and outputs
+captures/
+
+# Misc
+.DS_Store
+.gradle
+
+# VS Code
+.vscode/
