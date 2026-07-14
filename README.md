@@ -4,7 +4,44 @@
 
 GemmaGPT is a production-ready AI chat application that runs entirely on your Android device. No internet connection is required after model setup. Your conversations never leave your phone.
 
----
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="public/home.jpg" alt="Home Screen" width="280"/>
+      <br>
+      <b>🏠 Home</b>
+    </td>
+    <td align="center">
+      <img src="public/chat.jpg" alt="Chat Screen" width="280"/>
+      <br>
+      <b>💬 Chat</b>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="public/model.jpg" alt="Model Manager" width="280"/>
+      <br>
+      <b>🧠 Model Manager</b>
+    </td>
+    <td align="center">
+      <img src="public/settings.jpg" alt="Settings" width="280"/>
+      <br>
+      <b>⚙️ Settings</b>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" colspan="2">
+      <img src="public/start.jpg" alt="Splash Screen" width="280"/>
+      <br>
+      <b>🚀 Splash Screen</b>
+    </td>
+  </tr>
+</table>
+
 
 ## Features
 
@@ -36,27 +73,7 @@ GemmaGPT is a production-ready AI chat application that runs entirely on your An
 
 ---
 
-## Screenshots
 
-### Home
-
-![App Home Screen](public/home.jpg)
-
-### Model Manager
-
-![Model Manager Screen](public/model.jpg)
-
-### Settings
-
-![Settings Screen](public/settings.jpg)
-
-### Chat
-
-![Chat Screen](public/chat.jpg)
-
-### Splash
-
-![Splash Screen](public/start.jpg)
 
 ## Model Download Instructions
 
